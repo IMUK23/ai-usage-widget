@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Usage Widget</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="titlebar">
+        <div class="brand"><span class="brand-mark">◎</span><span>AI Usage</span></div>
+        <div class="window-controls">
+          <button class="icon-button active" id="pin" title="Keep on top" aria-label="Keep on top">⌖</button>
+          <button class="icon-button" id="minimize" title="Minimize" aria-label="Minimize">−</button>
+          <button class="icon-button close" id="close" title="Hide widget" aria-label="Hide widget">×</button>
+        </div>
+      </header>
+      <section class="content">
+        <div class="intro">
+          <h1>Your AI usage</h1>
+          <p>Quota balances refresh automatically every 30 seconds.</p>
+        </div>
+        <section id="providers" class="providers" aria-live="polite"></section>
+        <footer class="footer-row">
+          <span id="last-checked">Waiting for usage data</span>
+          <span>Local on this device</span>
+        </footer>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
